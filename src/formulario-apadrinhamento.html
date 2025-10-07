@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Apadrinhamento - PetLove</title>
+    <link rel="stylesheet" href="../build/styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="index (1).html" style="text-decoration: none; color: inherit;">
+                    <h1 class="header__logo-text">🐾 PetLove</h1>
+                </a>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="index (1).html" class="header__nav-link">Início</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index (1).html#produtos" class="header__nav-link">Produtos</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="apadrinhamento.html" class="header__nav-link">Apadrinhamento</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index (1).html#contato" class="header__nav-link">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header__actions">
+                <button class="header__cart-btn">
+                    <span class="header__cart-icon">🛒</span>
+                    <span class="header__cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sponsorship Form Section -->
+    <section class="sponsorship-form-section">
+        <div class="sponsorship-form-section__container">
+            <div class="sponsorship-form-section__header">
+                <h1 class="sponsorship-form-section__title">Formulário de Apadrinhamento</h1>
+                <p class="sponsorship-form-section__subtitle">Você escolheu apadrinhar: <strong id="selectedDog"></strong></p>
+            </div>
+
+            <form class="sponsorship-form" id="sponsorshipForm">
+                <!-- Dados Pessoais -->
+                <div class="sponsorship-form__section">
+                    <h2 class="sponsorship-form__section-title">Dados Pessoais</h2>
+                    
+                    <div class="sponsorship-form__row">
+                        <div class="sponsorship-form__group">
+                            <label for="name" class="sponsorship-form__label">Nome Completo *</label>
+                            <input type="text" id="name" class="sponsorship-form__input" placeholder="Digite seu nome completo" required>
+                        </div>
+                        
+                        <div class="sponsorship-form__group">
+                            <label for="email" class="sponsorship-form__label">E-mail *</label>
+                            <input type="email" id="email" class="sponsorship-form__input" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="sponsorship-form__row">
+                        <div class="sponsorship-form__group">
+                            <label for="phone" class="sponsorship-form__label">Telefone *</label>
+                            <input type="tel" id="phone" class="sponsorship-form__input" placeholder="(00) 00000-0000" required>
+                        </div>
+                        
+                        <div class="sponsorship-form__group">
+                            <label for="cpf" class="sponsorship-form__label">CPF *</label>
+                            <input type="text" id="cpf" class="sponsorship-form__input" placeholder="000.000.000-00" required>
+                        </div>
+                    </div>
+                    
+                    <div class="sponsorship-form__row">
+                        <div class="sponsorship-form__group sponsorship-form__group--full">
+                            <label for="address" class="sponsorship-form__label">Endereço Completo *</label>
+                            <input type="text" id="address" class="sponsorship-form__input" placeholder="Rua, número, bairro, cidade, estado" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tipo de Apadrinhamento -->
+                <div class="sponsorship-form__section">
+                    <h2 class="sponsorship-form__section-title">Tipo de Apadrinhamento</h2>
+                    <p class="sponsorship-form__section-description">Escolha como você gostaria de ajudar seu afilhado</p>
+                    
+                    <div class="sponsorship-form__options">
+                        <label class="sponsorship-option">
+                            <input type="checkbox" name="sponsorship-type" value="racao" class="sponsorship-option__input">
+                            <div class="sponsorship-option__card">
+                                <div class="sponsorship-option__icon">🍖</div>
+                                <h3 class="sponsorship-option__title">Ração Mensal</h3>
+                                <p class="sponsorship-option__description">Alimentação nutritiva e balanceada</p>
+                                <p class="sponsorship-option__price">R$ 80,00/mês</p>
+                            </div>
+                        </label>
+                        
+                        <label class="sponsorship-option">
+                            <input type="checkbox" name="sponsorship-type" value="banho" class="sponsorship-option__input">
+                            <div class="sponsorship-option__card">
+                                <div class="sponsorship-option__icon">🛁</div>
+                                <h3 class="sponsorship-option__title">Banho e Tosa</h3>
+                                <p class="sponsorship-option__description">Higiene e cuidados estéticos</p>
+                                <p class="sponsorship-option__price">R$ 50,00/mês</p>
+                            </div>
+                        </label>
+                        
+                        <label class="sponsorship-option">
+                            <input type="checkbox" name="sponsorship-type" value="veterinario" class="sponsorship-option__input">
+                            <div class="sponsorship-option__card">
+                                <div class="sponsorship-option__icon">🏥</div>
+                                <h3 class="sponsorship-option__title">Cuidados Veterinários</h3>
+                                <p class="sponsorship-option__description">Consultas e tratamentos</p>
+                                <p class="sponsorship-option__price">R$ 120,00/mês</p>
+                            </div>
+                        </label>
+                        
+                        <label class="sponsorship-option">
+                            <input type="checkbox" name="sponsorship-type" value="vacinas" class="sponsorship-option__input">
+                            <div class="sponsorship-option__card">
+                                <div class="sponsorship-option__icon">💉</div>
+                                <h3 class="sponsorship-option__title">Vacinação</h3>
+                                <p class="sponsorship-option__description">Vacinas e vermífugos</p>
+                                <p class="sponsorship-option__price">R$ 60,00/mês</p>
+                            </div>
+                        </label>
+                        
+                        <label class="sponsorship-option">
+                            <input type="checkbox" name="sponsorship-type" value="completo" class="sponsorship-option__input">
+                            <div class="sponsorship-option__card sponsorship-option__card--featured">
+                                <div class="sponsorship-option__badge">Recomendado</div>
+                                <div class="sponsorship-option__icon">❤️</div>
+                                <h3 class="sponsorship-option__title">Apadrinhamento Completo</h3>
+                                <p class="sponsorship-option__description">Todos os cuidados inclusos</p>
+                                <p class="sponsorship-option__price">R$ 250,00/mês</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Frequência -->
+                <div class="sponsorship-form__section">
+                    <h2 class="sponsorship-form__section-title">Frequência do Apadrinhamento</h2>
+                    
+                    <div class="sponsorship-form__radio-group">
+                        <label class="sponsorship-form__radio">
+                            <input type="radio" name="frequency" value="mensal" checked>
+                            <span class="sponsorship-form__radio-label">Mensal</span>
+                        </label>
+                        
+                        <label class="sponsorship-form__radio">
+                            <input type="radio" name="frequency" value="trimestral">
+                            <span class="sponsorship-form__radio-label">Trimestral (5% desconto)</span>
+                        </label>
+                        
+                        <label class="sponsorship-form__radio">
+                            <input type="radio" name="frequency" value="anual">
+                            <span class="sponsorship-form__radio-label">Anual (10% desconto)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Mensagem Opcional -->
+                <div class="sponsorship-form__section">
+                    <h2 class="sponsorship-form__section-title">Mensagem (Opcional)</h2>
+                    
+                    <div class="sponsorship-form__group">
+                        <label for="message" class="sponsorship-form__label">Deixe uma mensagem para seu afilhado</label>
+                        <textarea id="message" class="sponsorship-form__textarea" placeholder="Escreva uma mensagem carinhosa..." rows="4"></textarea>
+                    </div>
+                </div>
+
+                <!-- Resumo -->
+                <div class="sponsorship-form__summary">
+                    <h3 class="sponsorship-form__summary-title">Resumo do Apadrinhamento</h3>
+                    <div class="sponsorship-form__summary-content">
+                        <div class="sponsorship-form__summary-item">
+                            <span>Afilhado:</span>
+                            <strong id="summaryDog">-</strong>
+                        </div>
+                        <div class="sponsorship-form__summary-item">
+                            <span>Tipo de ajuda:</span>
+                            <strong id="summaryType">Nenhum selecionado</strong>
+                        </div>
+                        <div class="sponsorship-form__summary-item">
+                            <span>Frequência:</span>
+                            <strong id="summaryFrequency">Mensal</strong>
+                        </div>
+                        <div class="sponsorship-form__summary-item sponsorship-form__summary-item--total">
+                            <span>Total:</span>
+                            <strong id="summaryTotal">R$ 0,00</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Termos -->
+                <div class="sponsorship-form__terms">
+                    <label class="sponsorship-form__checkbox">
+                        <input type="checkbox" id="terms" required>
+                        <span>Concordo com os <a href="#" class="sponsorship-form__link">termos e condições</a> do apadrinhamento</span>
+                    </label>
+                </div>
+
+                <!-- Botões -->
+                <div class="sponsorship-form__actions">
+                    <button type="button" class="sponsorship-form__btn sponsorship-form__btn--secondary" onclick="window.history.back()">Voltar</button>
+                    <button type="submit" class="sponsorship-form__btn sponsorship-form__btn--primary">Confirmar Apadrinhamento</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <h3 class="footer__logo-text">🐾 PetLove</h3>
+                    <p class="footer__tagline">Amor e cuidado para seu melhor amigo</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Produtos</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Alimentação</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Brinquedos</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Acessórios</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Atendimento</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Contato</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">FAQ</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Suporte</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 PetLove. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../build/scripts/main.js"></script>
+    <script>
+        // Obter o nome do cão da URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const dogName = urlParams.get('dog') || 'Não especificado';
+        
+        document.getElementById('selectedDog').textContent = dogName;
+        document.getElementById('summaryDog').textContent = dogName;
+
+        // Preços dos serviços
+        const prices = {
+            racao: 80,
+            banho: 50,
+            veterinario: 120,
+            vacinas: 60,
+            completo: 250
+        };
+
+        // Atualizar resumo quando checkboxes mudarem
+        const checkboxes = document.querySelectorAll('input[name="sponsorship-type"]');
+        const frequencyRadios = document.querySelectorAll('input[name="frequency"]');
+
+        function updateSummary() {
+            const selected = Array.from(checkboxes)
+                .filter(cb => cb.checked)
+                .map(cb => cb.value);
+            
+            const frequency = document.querySelector('input[name="frequency"]:checked').value;
+            
+            // Calcular total
+            let total = 0;
+            const selectedNames = [];
+            
+            selected.forEach(type => {
+                total += prices[type];
+                selectedNames.push(type.charAt(0).toUpperCase() + type.slice(1));
+            });
+            
+            // Aplicar desconto por frequência
+            let discount = 1;
+            if (frequency === 'trimestral') {
+                discount = 0.95;
+                total *= 3;
+            } else if (frequency === 'anual') {
+                discount = 0.90;
+                total *= 12;
+            }
+            
+            total *= discount;
+            
+            // Atualizar interface
+            document.getElementById('summaryType').textContent = 
+                selectedNames.length > 0 ? selectedNames.join(', ') : 'Nenhum selecionado';
+            document.getElementById('summaryFrequency').textContent = 
+                frequency.charAt(0).toUpperCase() + frequency.slice(1);
+            document.getElementById('summaryTotal').textContent = 
+                `R$ ${total.toFixed(2).replace('.', ',')}`;
+        }
+
+        checkboxes.forEach(cb => cb.addEventListener('change', updateSummary));
+        frequencyRadios.forEach(radio => radio.addEventListener('change', updateSummary));
+
+        // Adicionar efeito visual aos cards de opção
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', function() {
+                const card = this.parentElement.querySelector('.sponsorship-option__card');
+                if (this.checked) {
+                    card.classList.add('sponsorship-option__card--selected');
+                } else {
+                    card.classList.remove('sponsorship-option__card--selected');
+                }
+            });
+        });
+
+        // Submissão do formulário
+        document.getElementById('sponsorshipForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Validar se pelo menos uma opção foi selecionada
+            const selected = Array.from(checkboxes).filter(cb => cb.checked);
+            if (selected.length === 0) {
+                alert('Por favor, selecione pelo menos um tipo de apadrinhamento.');
+                return;
+            }
+            
+            // Coletar dados do formulário
+            const formData = {
+                dog: dogName,
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                cpf: document.getElementById('cpf').value,
+                address: document.getElementById('address').value,
+                sponsorshipTypes: selected.map(cb => cb.value),
+                frequency: document.querySelector('input[name="frequency"]:checked').value,
+                message: document.getElementById('message').value,
+                total: document.getElementById('summaryTotal').textContent
+            };
+            
+            // Enviar email (simulado)
+            sendSponsorshipEmail(formData);
+        });
+
+        function sendSponsorshipEmail(data) {
+            // Criar corpo do email
+            const emailBody = `
+Nova Solicitação de Apadrinhamento
+=====================================
+
+DADOS DO PADRINHO:
+Nome: ${data.name}
+E-mail: ${data.email}
+Telefone: ${data.phone}
+CPF: ${data.cpf}
+Endereço: ${data.address}
+
+DADOS DO APADRINHAMENTO:
+Afilhado: ${data.dog}
+Tipo de ajuda: ${data.sponsorshipTypes.join(', ')}
+Frequência: ${data.frequency}
+Valor total: ${data.total}
+
+MENSAGEM:
+${data.message || 'Nenhuma mensagem'}
+
+=====================================
+Data: ${new Date().toLocaleString('pt-BR')}
+            `.trim();
+            
+            // Simular envio de email
+            console.log('Email enviado:', emailBody);
+            
+            // Criar link mailto
+            const mailtoLink = `mailto:contato@petlove.com?subject=Solicitação de Apadrinhamento - ${data.dog}&body=${encodeURIComponent(emailBody)}`;
+            
+            // Mostrar mensagem de sucesso
+            alert('Obrigado! Sua solicitação de apadrinhamento foi enviada com sucesso. Em breve entraremos em contato.');
+            
+            // Abrir cliente de email
+            window.location.href = mailtoLink;
+            
+            // Redirecionar após 2 segundos
+            setTimeout(() => {
+                window.location.href = 'index (1).html';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>

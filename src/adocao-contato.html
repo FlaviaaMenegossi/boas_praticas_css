@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoção - Contato | PetLove</title>
+    <link rel="stylesheet" href="../build/styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <h1 class="header__logo-text">🐾 PetLove</h1>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="index (1).html" class="header__nav-link">Início</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index (1).html#produtos" class="header__nav-link">Produtos</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index (1).html#adocao" class="header__nav-link">Adoção</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index (1).html#contato" class="header__nav-link">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header__actions">
+                <button class="header__cart-btn">
+                    <span class="header__cart-icon">🛒</span>
+                    <span class="header__cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Adoption Contact Hero -->
+    <section class="adoption-hero">
+        <div class="adoption-hero__container">
+            <div class="adoption-hero__content">
+                <h1 class="adoption-hero__title">Quero Adotar</h1>
+                <p class="adoption-hero__subtitle" id="selected-pet-info">
+                    Preencha o formulário abaixo para iniciar o processo de adoção
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adoption Form Section -->
+    <section class="adoption-form-section">
+        <div class="adoption-form-section__container">
+            <div class="adoption-form-section__content">
+                <div class="adoption-form-section__info">
+                    <h2 class="adoption-form-section__title">Formulário de Adoção</h2>
+                    <p class="adoption-form-section__description">
+                        Todas as informações fornecidas serão tratadas com confidencialidade e utilizadas apenas para o processo de adoção.
+                    </p>
+                    
+                    <div class="adoption-process">
+                        <h3 class="adoption-process__title">Como funciona o processo:</h3>
+                        <ol class="adoption-process__steps">
+                            <li class="adoption-process__step">
+                                <strong>Preenchimento do formulário</strong> - Forneça suas informações pessoais e sobre sua experiência com pets
+                            </li>
+                            <li class="adoption-process__step">
+                                <strong>Análise da solicitação</strong> - Nossa equipe avaliará sua solicitação em até 48 horas
+                            </li>
+                            <li class="adoption-process__step">
+                                <strong>Entrevista</strong> - Realizaremos uma conversa para conhecê-lo melhor
+                            </li>
+                            <li class="adoption-process__step">
+                                <strong>Visita domiciliar</strong> - Verificaremos se o ambiente é adequado para o pet
+                            </li>
+                            <li class="adoption-process__step">
+                                <strong>Adoção</strong> - Se tudo estiver em ordem, você poderá levar seu novo amigo para casa!
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                <form class="adoption-form" id="adoptionForm">
+                    <div class="adoption-form__section">
+                        <h3 class="adoption-form__section-title">Informações Pessoais</h3>
+                        
+                        <div class="adoption-form__row">
+                            <div class="adoption-form__group">
+                                <label for="full-name" class="adoption-form__label">Nome Completo *</label>
+                                <input type="text" id="full-name" class="adoption-form__input" required>
+                            </div>
+                            
+                            <div class="adoption-form__group">
+                                <label for="cpf" class="adoption-form__label">CPF *</label>
+                                <input type="text" id="cpf" class="adoption-form__input" placeholder="000.000.000-00" required>
+                            </div>
+                        </div>
+                        
+                        <div class="adoption-form__row">
+                            <div class="adoption-form__group">
+                                <label for="email" class="adoption-form__label">E-mail *</label>
+                                <input type="email" id="email" class="adoption-form__input" required>
+                            </div>
+                            
+                            <div class="adoption-form__group">
+                                <label for="phone" class="adoption-form__label">Telefone *</label>
+                                <input type="tel" id="phone" class="adoption-form__input" placeholder="(00) 00000-0000" required>
+                            </div>
+                        </div>
+                        
+                        <div class="adoption-form__row">
+                            <div class="adoption-form__group">
+                                <label for="age" class="adoption-form__label">Idade *</label>
+                                <input type="number" id="age" class="adoption-form__input" min="18" required>
+                            </div>
+                            
+                            <div class="adoption-form__group">
+                                <label for="profession" class="adoption-form__label">Profissão *</label>
+                                <input type="text" id="profession" class="adoption-form__input" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="adoption-form__section">
+                        <h3 class="adoption-form__section-title">Endereço</h3>
+                        
+                        <div class="adoption-form__row">
+                            <div class="adoption-form__group">
+                                <label for="cep" class="adoption-form__label">CEP *</label>
+                                <input type="text" id="cep" class="adoption-form__input" placeholder="00000-000" required>
+                            </div>
+                            
+                            <div class="adoption-form__group">
+                                <label for="city" class="adoption-form__label">Cidade *</label>
+                                <input type="text" id="city" class="adoption-form__input" required>
+                            </div>
+                        </div>
+                        
+                        <div class="adoption-form__group">
+                            <label for="address" class="adoption-form__label">Endereço Completo *</label>
+                            <input type="text" id="address" class="adoption-form__input" placeholder="Rua, número, bairro" required>
+                        </div>
+                        
+                        <div class="adoption-form__row">
+                            <div class="adoption-form__group">
+                                <label for="housing-type" class="adoption-form__label">Tipo de Moradia *</label>
+                                <select id="housing-type" class="adoption-form__input" required>
+                                    <option value="">Selecione</option>
+                                    <option value="casa">Casa</option>
+                                    <option value="apartamento">Apartamento</option>
+                                    <option value="sitio">Sítio/Chácara</option>
+                                </select>
+                            </div>
+                            
+                            <div class="adoption-form__group">
+                                <label for="housing-ownership" class="adoption-form__label">Situação da Moradia *</label>
+                                <select id="housing-ownership" class="adoption-form__input" required>
+                                    <option value="">Selecione</option>
+                                    <option value="propria">Própria</option>
+                                    <option value="alugada">Alugada</option>
+                                    <option value="familia">Casa da família</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="adoption-form__section">
+                        <h3 class="adoption-form__section-title">Sobre o Pet Escolhido</h3>
+                        
+                        <div class="adoption-form__group">
+                            <label for="selected-pet" class="adoption-form__label">Pet Selecionado *</label>
+                            <input type="text" id="selected-pet" class="adoption-form__input" readonly>
+                        </div>
+                        
+                        <div class="adoption-form__group">
+                            <label for="adoption-reason" class="adoption-form__label">Por que deseja adotar este pet? *</label>
+                            <textarea id="adoption-reason" class="adoption-form__textarea" rows="4" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="adoption-form__section">
+                        <h3 class="adoption-form__section-title">Experiência com Pets</h3>
+                        
+                        <div class="adoption-form__group">
+                            <label for="pet-experience" class="adoption-form__label">Já teve pets antes? *</label>
+                            <select id="pet-experience" class="adoption-form__input" required>
+                                <option value="">Selecione</option>
+                                <option value="sim">Sim</option>
+                                <option value="nao">Não</option>
+                            </select>
+                        </div>
+                        
+                        <div class="adoption-form__group">
+                            <label for="current-pets" class="adoption-form__label">Possui outros pets atualmente?</label>
+                            <textarea id="current-pets" class="adoption-form__textarea" rows="3" placeholder="Descreva quais pets você tem atualmente (se houver)"></textarea>
+                        </div>
+                        
+                        <div class="adoption-form__group">
+                            <label for="daily-routine" class="adoption-form__label">Descreva sua rotina diária *</label>
+                            <textarea id="daily-routine" class="adoption-form__textarea" rows="4" placeholder="Horários de trabalho, tempo disponível para o pet, etc." required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="adoption-form__section">
+                        <h3 class="adoption-form__section-title">Compromissos</h3>
+                        
+                        <div class="adoption-form__checkboxes">
+                            <label class="adoption-form__checkbox">
+                                <input type="checkbox" required>
+                                <span class="adoption-form__checkbox-mark"></span>
+                                Comprometo-me a manter o pet sempre com ração de qualidade e água fresca
+                            </label>
+                            
+                            <label class="adoption-form__checkbox">
+                                <input type="checkbox" required>
+                                <span class="adoption-form__checkbox-mark"></span>
+                                Comprometo-me a levar o pet ao veterinário regularmente
+                            </label>
+                            
+                            <label class="adoption-form__checkbox">
+                                <input type="checkbox" required>
+                                <span class="adoption-form__checkbox-mark"></span>
+                                Comprometo-me a manter as vacinas e vermifugação em dia
+                            </label>
+                            
+                            <label class="adoption-form__checkbox">
+                                <input type="checkbox" required>
+                                <span class="adoption-form__checkbox-mark"></span>
+                                Comprometo-me a nunca abandonar o pet
+                            </label>
+                            
+                            <label class="adoption-form__checkbox">
+                                <input type="checkbox" required>
+                                <span class="adoption-form__checkbox-mark"></span>
+                                Autorizo visitas de acompanhamento da equipe PetLove
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="adoption-form__actions">
+                        <button type="submit" class="adoption-form__submit">
+                            Enviar Solicitação de Adoção
+                        </button>
+                        <a href="index (1).html#adocao" class="adoption-form__back">
+                            Voltar para Galeria
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <h3 class="footer__logo-text">🐾 PetLove</h3>
+                    <p class="footer__tagline">Amor e cuidado para seu melhor amigo</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Produtos</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Alimentação</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Brinquedos</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Acessórios</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Atendimento</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Contato</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">FAQ</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Suporte</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 PetLove. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Função para capturar o parâmetro do pet selecionado
+        function getSelectedPet() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const petName = urlParams.get('pet');
+            
+            if (petName) {
+                document.getElementById('selected-pet').value = petName;
+                document.getElementById('selected-pet-info').textContent = 
+                    `Você escolheu adotar o ${petName}! Preencha o formulário abaixo para iniciar o processo.`;
+            }
+        }
+
+        // Função para formatar CPF
+        function formatCPF(cpf) {
+            return cpf.replace(/\D/g, '')
+                     .replace(/(\d{3})(\d)/, '$1.$2')
+                     .replace(/(\d{3})(\d)/, '$1.$2')
+                     .replace(/(\d{3})(\d{1,2})/, '$1-$2')
+                     .replace(/(-\d{2})\d+?$/, '$1');
+        }
+
+        // Função para formatar telefone
+        function formatPhone(phone) {
+            return phone.replace(/\D/g, '')
+                       .replace(/(\d{2})(\d)/, '($1) $2')
+                       .replace(/(\d{5})(\d)/, '$1-$2')
+                       .replace(/(-\d{4})\d+?$/, '$1');
+        }
+
+        // Função para formatar CEP
+        function formatCEP(cep) {
+            return cep.replace(/\D/g, '')
+                     .replace(/(\d{5})(\d)/, '$1-$2')
+                     .replace(/(-\d{3})\d+?$/, '$1');
+        }
+
+        // Event listeners para formatação
+        document.addEventListener('DOMContentLoaded', function() {
+            getSelectedPet();
+
+            // Formatação de CPF
+            document.getElementById('cpf').addEventListener('input', function(e) {
+                e.target.value = formatCPF(e.target.value);
+            });
+
+            // Formatação de telefone
+            document.getElementById('phone').addEventListener('input', function(e) {
+                e.target.value = formatPhone(e.target.value);
+            });
+
+            // Formatação de CEP
+            document.getElementById('cep').addEventListener('input', function(e) {
+                e.target.value = formatCEP(e.target.value);
+            });
+
+            // Submissão do formulário
+            document.getElementById('adoptionForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Aqui você pode adicionar a lógica para enviar os dados
+                alert('Solicitação de adoção enviada com sucesso! Entraremos em contato em breve.');
+                
+                // Redirecionar para a página principal
+                window.location.href = 'index (1).html';
+            });
+        });
+    </script>
+</body>
+</html>

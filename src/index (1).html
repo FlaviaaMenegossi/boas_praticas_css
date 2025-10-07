@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetLove - E-commerce para seu melhor amigo</title>
+    <link rel="stylesheet" href="../build/styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <h1 class="header__logo-text">🐾 PetLove</h1>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Início</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#produtos" class="header__nav-link">Produtos</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#" class="header__nav-link">Sobre</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#contato" class="header__nav-link">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header__actions">
+                <button class="header__cart-btn">
+                    <span class="header__cart-icon">🛒</span>
+                    <span class="header__cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <h2 class="hero__title">Tudo que seu pet precisa, com muito amor!</h2>
+                <p class="hero__subtitle">Produtos de qualidade para cães, gatos e outros pets especiais</p>
+                <button class="hero__cta-btn">Ver Produtos</button>
+            </div>
+         <div class="hero__image">
+                <div class="hero__pet-illustration">
+                    <img src="../images/yorkshire-removebg-preview.png" alt="Imagem de um cachorro" />
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="produtos">
+        <div class="products__container">
+            <h2 class="products__title">Nossos Produtos</h2>
+            <p class="products__subtitle">Selecionados especialmente para o bem-estar do seu pet</p>
+            
+            <div class="products__grid">
+                <!-- Product Card 1 -->
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img class="product-card__image" src="../images/racao.jpg" alt="Ração Premium para Cães">
+                        <div class="product-card__badge">Novo</div>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Ração Premium para Cães</h3>
+                        <p class="product-card__description">
+                            Ração super premium com ingredientes naturais, rica em proteínas e vitaminas essenciais para a saúde do seu cão.
+                        </p>
+                        <div class="product-card__price">
+                            <span class="product-card__price-current">R$ 89,90</span>
+                            <span class="product-card__price-old">R$ 109,90</span>
+                        </div>
+                        <button class="product-card__btn">Adicionar ao Carrinho</button>
+                    </div>
+                </article>
+
+                <!-- Product Card 2 - Featured -->
+                <article class="product-card product-card--featured">
+                    <div class="product-card__image-wrapper">
+                        <img class="product-card__image" src="../images/brinquedo.jpg" alt="Brinquedo Interativo">
+                        <div class="product-card__badge product-card__badge--featured">Destaque</div>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Brinquedo Interativo</h3>
+                        <p class="product-card__description">
+                            Brinquedo inteligente que estimula a mente do seu pet, promovendo diversão e exercício mental.
+                        </p>
+                        <div class="product-card__price">
+                            <span class="product-card__price-current">R$ 45,90</span>
+                        </div>
+                        <button class="product-card__btn product-card__btn--featured">Adicionar ao Carrinho</button>
+                    </div>
+                </article>
+
+                <!-- Product Card 3 -->
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img class="product-card__image" src="../images/coleira-de-cachorro-isolada-em-branco-close-up.jpg" alt="Coleira Elegante">
+                        <div class="product-card__badge">Popular</div>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Coleira Elegante</h3>
+                        <p class="product-card__description">
+                            Coleira ajustável feita com materiais resistentes e design moderno para o conforto do seu pet.
+                        </p>
+                        <div class="product-card__price">
+                            <span class="product-card__price-current">R$ 29,90</span>
+                        </div>
+                        <button class="product-card__btn">Adicionar ao Carrinho</button>
+                    </div>
+                </article>
+
+                <!-- Product Card 4 -->
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img class="product-card__image" src="../images/adoravel-cachorrinho-branco.png" alt="Cama Confortável">
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Cama Confortável</h3>
+                        <p class="product-card__description">
+                            Cama ortopédica com espuma de alta densidade, proporcionando o máximo conforto para o descanso.
+                        </p>
+                        <div class="product-card__price">
+                            <span class="product-card__price-current">R$ 159,90</span>
+                            <span class="product-card__price-old">R$ 199,90</span>
+                        </div>
+                        <button class="product-card__btn">Adicionar ao Carrinho</button>
+                    </div>
+                </article>
+
+                <!-- Product Card 5 -->
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img class="product-card__image" src="../images/shampoo.jpg" alt="Shampoo Natural">
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Shampoo Natural</h3>
+                        <p class="product-card__description">
+                            Shampoo hipoalergênico com ingredientes naturais, ideal para peles sensíveis e pelos delicados.
+                        </p>
+                        <div class="product-card__price">
+                            <span class="product-card__price-current">R$ 24,90</span>
+                        </div>
+                        <button class="product-card__btn">Adicionar ao Carrinho</button>
+                    </div>
+                </article>
+
+                <!-- Product Card 6 -->
+                <article class="product-card">
+                    <div class="product-card__image-wrapper">
+                        <img class="product-card__image" src="../images/pestiscoo.jpg" alt="Petisco Saudável">
+                        <div class="product-card__badge">Orgânico</div>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">Petisco Saudável</h3>
+                        <p class="product-card__description">
+                            Petiscos naturais sem conservantes, ricos em nutrientes e com sabor irresistível para seu pet.
+                        </p>
+                        <div class="product-card__price">
+                            <span class="product-card__price-current">R$ 19,90</span>
+                        </div>
+                        <button class="product-card__btn">Adicionar ao Carrinho</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dog Breeds Section -->
+    <section class="breeds" id="racas-cachorros">
+        <div class="breeds__container">
+            <h2 class="breeds__title">Raças de Cachorros</h2>
+            <p class="breeds__subtitle">Conheça as raças mais populares e adoráveis</p>
+            
+            <div class="breeds__grid">
+                <!-- Breed Card 1 - Maltês -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/maltes.jpg" alt="Maltês">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Maltês</h3>
+                        <p class="breed-card__description">
+                            Pequeno, elegante e afetuoso. Perfeito para apartamentos e famílias.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 2 - Golden Retriever -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/golden.jpg" alt="Golden Retriever">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Golden Retriever</h3>
+                        <p class="breed-card__description">
+                            Inteligente, leal e amigável. Ideal para famílias com crianças.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 3 - Bulldog Francês -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/bulldog.jpg" alt="Bulldog Francês">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Bulldog Francês</h3>
+                        <p class="breed-card__description">
+                            Compacto, brincalhão e carismático. Ótimo companheiro urbano.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 4 - Poodle -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/poodle.jpg" alt="Poodle">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Poodle</h3>
+                        <p class="breed-card__description">
+                            Versátil, inteligente e hipoalergênico. Disponível em vários tamanhos.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 5 - Labrador -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/labrador.jpg" alt="Labrador Retriever">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Labrador Retriever</h3>
+                        <p class="breed-card__description">
+                            Energético, sociável e confiável. Perfeito para vida ativa.
+                        </p>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="breeds__cta">
+                <a href="racas.html" class="breeds__btn">Ver Mais Raças</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cat Breeds Section -->
+    <section class="breeds breeds--cats" id="racas-gatos">
+        <div class="breeds__container">
+            <h2 class="breeds__title">Raças de Gatos</h2>
+            <p class="breeds__subtitle">Descubra os felinos mais encantadores</p>
+            
+            <div class="breeds__grid">
+                <!-- Breed Card 1 - Persa -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/persa.jpg" alt="Gato Persa">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Persa</h3>
+                        <p class="breed-card__description">
+                            Elegante, calmo e de pelos longos. Ideal para ambientes tranquilos.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 2 - Siamês -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/siames.jpg" alt="Gato Siamês">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Siamês</h3>
+                        <p class="breed-card__description">
+                            Comunicativo, inteligente e social. Adora interagir com humanos.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 3 - Maine Coon -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/mainecoon.jpg" alt="Maine Coon">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Maine Coon</h3>
+                        <p class="breed-card__description">
+                            Grande, gentil e peludo. Conhecido como "gigante gentil".
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 4 - Bengal -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/bengal.png" alt="Gato Bengal">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">Bengal</h3>
+                        <p class="breed-card__description">
+                            Exótico, ativo e selvagem. Pelagem com padrão de leopardo.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Breed Card 5 - British Shorthair -->
+                <article class="breed-card">
+                    <div class="breed-card__image-wrapper">
+                        <img class="breed-card__image" src="../images/racas/british.jpg" alt="British Shorthair">
+                    </div>
+                    <div class="breed-card__content">
+                        <h3 class="breed-card__title">British Shorthair</h3>
+                        <p class="breed-card__description">
+                            Robusto, independente e carinhoso. Ótimo para famílias.
+                        </p>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="breeds__cta">
+                <a href="racas.html#gatos" class="breeds__btn">Ver Mais Raças</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pet Care Tips Section -->
+    <section class="tips" id="dicas">
+        <div class="tips__container">
+            <h2 class="tips__title">Dicas de Cuidados com seu Pet</h2>
+            <p class="tips__subtitle">Informações essenciais para manter seu amigo saudável e feliz</p>
+            
+            <div class="tips__grid">
+                <!-- Tip Card 1 -->
+                <article class="tip-card">
+                    <div class="tip-card__icon">🍖</div>
+                    <h3 class="tip-card__title">Alimentação Balanceada</h3>
+                    <p class="tip-card__description">
+                        Ofereça ração de qualidade adequada à idade e porte do seu pet. Evite alimentos humanos que podem ser tóxicos, como chocolate, cebola e uvas.
+                    </p>
+                </article>
+
+                <!-- Tip Card 2 -->
+                <article class="tip-card">
+                    <div class="tip-card__icon">💧</div>
+                    <h3 class="tip-card__title">Hidratação Constante</h3>
+                    <p class="tip-card__description">
+                        Mantenha sempre água fresca e limpa disponível. Troque a água pelo menos duas vezes ao dia e lave o recipiente regularmente.
+                    </p>
+                </article>
+
+                <!-- Tip Card 3 -->
+                <article class="tip-card">
+                    <div class="tip-card__icon">🏃</div>
+                    <h3 class="tip-card__title">Exercícios Diários</h3>
+                    <p class="tip-card__description">
+                        Cachorros precisam de passeios diários. Gatos se beneficiam de brincadeiras interativas. O exercício previne obesidade e problemas comportamentais.
+                    </p>
+                </article>
+
+                <!-- Tip Card 4 -->
+                <article class="tip-card">
+                    <div class="tip-card__icon">💉</div>
+                    <h3 class="tip-card__title">Visitas ao Veterinário</h3>
+                    <p class="tip-card__description">
+                        Consultas regulares são essenciais. Mantenha as vacinas em dia e faça check-ups anuais para prevenir doenças e garantir a saúde do pet.
+                    </p>
+                </article>
+
+                <!-- Tip Card 5 -->
+                <article class="tip-card">
+                    <div class="tip-card__icon">🛁</div>
+                    <h3 class="tip-card__title">Higiene Regular</h3>
+                    <p class="tip-card__description">
+                        Banhos periódicos, escovação de pelos e dentes, corte de unhas e limpeza de ouvidos são fundamentais para o bem-estar do seu pet.
+                    </p>
+                </article>
+
+                <!-- Tip Card 6 -->
+                <article class="tip-card">
+                    <div class="tip-card__icon">❤️</div>
+                    <h3 class="tip-card__title">Amor e Atenção</h3>
+                    <p class="tip-card__description">
+                        Dedique tempo de qualidade ao seu pet. Carinho, brincadeiras e interação fortalecem o vínculo e contribuem para a saúde emocional.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="success-stories" id="historias-sucesso">
+        <div class="success-stories__container">
+            <h2 class="success-stories__title">Histórias de Sucesso</h2>
+            <p class="success-stories__subtitle">Vidas transformadas através da adoção responsável</p>
+            
+            <div class="success-stories__grid">
+                <!-- Success Story 1 -->
+                <article class="success-story">
+                    <div class="success-story__images">
+                        <div class="success-story__before">
+                            <img src="../images/adocao/cao1.jpg" alt="Antes da adoção" class="success-story__image">
+                            <span class="success-story__label">Antes</span>
+                        </div>
+                        <div class="success-story__after">
+                            <img src="../images/adocao/cao1.jpg" alt="Depois da adoção" class="success-story__image">
+                            <span class="success-story__label">Depois</span>
+                        </div>
+                    </div>
+                    <div class="success-story__content">
+                        <h3 class="success-story__pet-name">Max</h3>
+                        <p class="success-story__testimonial">
+                            "Max chegou até nós muito assustado e desnutrido. Hoje é o cão mais carinhoso e brincalhão que já conheci. A adoção mudou nossas vidas para melhor!"
+                        </p>
+                        <div class="success-story__author">
+                            <span class="success-story__author-name">- Família Santos</span>
+                            <span class="success-story__location">São Paulo, SP</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Success Story 2 -->
+                <article class="success-story">
+                    <div class="success-story__images">
+                        <div class="success-story__before">
+                            <img src="../images/adocao/cao2.jpg" alt="Antes da adoção" class="success-story__image">
+                            <span class="success-story__label">Antes</span>
+                        </div>
+                        <div class="success-story__after">
+                            <img src="../images/adocao/cao2.jpg" alt="Depois da adoção" class="success-story__image">
+                            <span class="success-story__label">Depois</span>
+                        </div>
+                    </div>
+                    <div class="success-story__content">
+                        <h3 class="success-story__pet-name">Luna</h3>
+                        <p class="success-story__testimonial">
+                            "Luna estava em um abrigo há meses. Quando a trouxemos para casa, ela floresceu! Agora é a companheira perfeita para nossas caminhadas matinais."
+                        </p>
+                        <div class="success-story__author">
+                            <span class="success-story__author-name">- João e Maria</span>
+                            <span class="success-story__location">Rio de Janeiro, RJ</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Success Story 3 -->
+                <article class="success-story">
+                    <div class="success-story__images">
+                        <div class="success-story__before">
+                            <img src="../images/adocao/cao3.jpg" alt="Antes da adoção" class="success-story__image">
+                            <span class="success-story__label">Antes</span>
+                        </div>
+                        <div class="success-story__after">
+                            <img src="../images/adocao/cao3.jpg" alt="Depois da adoção" class="success-story__image">
+                            <span class="success-story__label">Depois</span>
+                        </div>
+                    </div>
+                    <div class="success-story__content">
+                        <h3 class="success-story__pet-name">Buddy</h3>
+                        <p class="success-story__testimonial">
+                            "Buddy era muito tímido e não confiava em pessoas. Com muito amor e paciência, hoje ele é o cão mais sociável do bairro. Adotar foi a melhor decisão!"
+                        </p>
+                        <div class="success-story__author">
+                            <span class="success-story__author-name">- Ana Clara</span>
+                            <span class="success-story__location">Belo Horizonte, MG</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="success-stories__cta">
+                <p class="success-stories__cta-text">Você também pode fazer a diferença na vida de um animal!</p>
+                <a href="#adocao" class="success-stories__btn">Quero Adotar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sponsorship System Section -->
+    <section class="sponsorship" id="apadrinhamento">
+        <div class="sponsorship__container">
+            <h2 class="sponsorship__title">Sistema de Apadrinhamento</h2>
+            <p class="sponsorship__subtitle">Adote à distância e ajude um animal necessitado</p>
+            
+            <div class="sponsorship__content">
+                <div class="sponsorship__info">
+                    <h3 class="sponsorship__info-title">Como Funciona?</h3>
+                    <div class="sponsorship__steps">
+                        <div class="sponsorship__step">
+                            <div class="sponsorship__step-number">1</div>
+                            <div class="sponsorship__step-content">
+                                <h4 class="sponsorship__step-title">Escolha um Animal</h4>
+                                <p class="sponsorship__step-description">Selecione um cãozinho que precisa de ajuda</p>
+                            </div>
+                        </div>
+                        
+                        <div class="sponsorship__step">
+                            <div class="sponsorship__step-number">2</div>
+                            <div class="sponsorship__step-content">
+                                <h4 class="sponsorship__step-title">Defina sua Contribuição</h4>
+                                <p class="sponsorship__step-description">Escolha como quer ajudar: ração, banho, vacina ou tudo</p>
+                            </div>
+                        </div>
+                        
+                        <div class="sponsorship__step">
+                            <div class="sponsorship__step-number">3</div>
+                            <div class="sponsorship__step-content">
+                                <h4 class="sponsorship__step-title">Acompanhe o Progresso</h4>
+                                <p class="sponsorship__step-description">Receba atualizações sobre o bem-estar do seu afilhado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sponsorship__benefits">
+                    <h3 class="sponsorship__benefits-title">Benefícios do Apadrinhamento</h3>
+                    <ul class="sponsorship__benefits-list">
+                        <li class="sponsorship__benefit">
+                            <span class="sponsorship__benefit-icon">🏥</span>
+                            <span class="sponsorship__benefit-text">Cuidados veterinários regulares</span>
+                        </li>
+                        <li class="sponsorship__benefit">
+                            <span class="sponsorship__benefit-icon">🍖</span>
+                            <span class="sponsorship__benefit-text">Alimentação nutritiva e balanceada</span>
+                        </li>
+                        <li class="sponsorship__benefit">
+                            <span class="sponsorship__benefit-icon">🛁</span>
+                            <span class="sponsorship__benefit-text">Higiene e cuidados especiais</span>
+                        </li>
+                        <li class="sponsorship__benefit">
+                            <span class="sponsorship__benefit-icon">💉</span>
+                            <span class="sponsorship__benefit-text">Vacinação em dia</span>
+                        </li>
+                        <li class="sponsorship__benefit">
+                            <span class="sponsorship__benefit-icon">❤️</span>
+                            <span class="sponsorship__benefit-text">Muito amor e carinho</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="sponsorship__cta">
+                <p class="sponsorship__cta-text">Faça a diferença na vida de um animal hoje mesmo!</p>
+                <a href="apadrinhamento.html" class="sponsorship__btn">Quero Apadrinhar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adoption Gallery Section -->
+    <section class="adoption-gallery" id="adocao">
+        <div class="adoption-gallery__container">
+            <h2 class="adoption-gallery__title">Cães Disponíveis para Adoção</h2>
+            <p class="adoption-gallery__subtitle">Encontre seu novo melhor amigo</p>
+            
+            <div class="adoption-gallery__grid">
+                <!-- Dog Card 1 -->
+                <article class="adoption-card">
+                    <div class="adoption-card__image-wrapper">
+                        <img class="adoption-card__image" src="../images/adocao/cao1.jpg" alt="Max - Cão para adoção">
+                        <div class="adoption-card__badge">Urgente</div>
+                    </div>
+                    <div class="adoption-card__content">
+                        <h3 class="adoption-card__name">Max</h3>
+                        <div class="adoption-card__details">
+                            <span class="adoption-card__age">2 anos</span>
+                            <span class="adoption-card__size">Porte Médio</span>
+                            <span class="adoption-card__gender">Macho</span>
+                        </div>
+                        <p class="adoption-card__description">
+                            Cão carinhoso e brincalhão, adora crianças e outros animais. Já castrado e vacinado.
+                        </p>
+                        <div class="adoption-card__traits">
+                            <span class="adoption-card__trait">Dócil</span>
+                            <span class="adoption-card__trait">Brincalhão</span>
+                            <span class="adoption-card__trait">Sociável</span>
+                        </div>
+                        <button class="adoption-card__btn" onclick="openAdoptionForm('Max')">Quero Adotar</button>
+                    </div>
+                </article>
+
+                <!-- Dog Card 2 -->
+                <article class="adoption-card">
+                    <div class="adoption-card__image-wrapper">
+                        <img class="adoption-card__image" src="../images/adocao/cao2.jpg" alt="Luna - Cão para adoção">
+                        <div class="adoption-card__badge">Disponível</div>
+                    </div>
+                    <div class="adoption-card__content">
+                        <h3 class="adoption-card__name">Luna</h3>
+                        <div class="adoption-card__details">
+                            <span class="adoption-card__age">1 ano</span>
+                            <span class="adoption-card__size">Porte Pequeno</span>
+                            <span class="adoption-card__gender">Fêmea</span>
+                        </div>
+                        <p class="adoption-card__description">
+                            Cadela alegre e energética, perfeita para famílias ativas. Adora passeios e brincadeiras.
+                        </p>
+                        <div class="adoption-card__traits">
+                            <span class="adoption-card__trait">Energética</span>
+                            <span class="adoption-card__trait">Inteligente</span>
+                            <span class="adoption-card__trait">Leal</span>
+                        </div>
+                        <button class="adoption-card__btn" onclick="openAdoptionForm('Luna')">Quero Adotar</button>
+                    </div>
+                </article>
+
+                <!-- Dog Card 3 -->
+                <article class="adoption-card">
+                    <div class="adoption-card__image-wrapper">
+                        <img class="adoption-card__image" src="../images/adocao/cao3.jpg" alt="Buddy - Cão para adoção">
+                        <div class="adoption-card__badge">Disponível</div>
+                    </div>
+                    <div class="adoption-card__content">
+                        <h3 class="adoption-card__name">Buddy</h3>
+                        <div class="adoption-card__details">
+                            <span class="adoption-card__age">3 anos</span>
+                            <span class="adoption-card__size">Porte Médio</span>
+                            <span class="adoption-card__gender">Macho</span>
+                        </div>
+                        <p class="adoption-card__description">
+                            Cão tranquilo e carinhoso, ideal para pessoas mais calmas. Muito obediente e fácil de treinar.
+                        </p>
+                        <div class="adoption-card__traits">
+                            <span class="adoption-card__trait">Calmo</span>
+                            <span class="adoption-card__trait">Obediente</span>
+                            <span class="adoption-card__trait">Carinhoso</span>
+                        </div>
+                        <button class="adoption-card__btn" onclick="openAdoptionForm('Buddy')">Quero Adotar</button>
+                    </div>
+                </article>
+
+                <!-- Dog Card 4 -->
+                <article class="adoption-card">
+                    <div class="adoption-card__image-wrapper">
+                        <img class="adoption-card__image" src="../images/adocao/cao4.jpg" alt="Bella - Cão para adoção">
+                        <div class="adoption-card__badge">Disponível</div>
+                    </div>
+                    <div class="adoption-card__content">
+                        <h3 class="adoption-card__name">Bella</h3>
+                        <div class="adoption-card__details">
+                            <span class="adoption-card__age">4 anos</span>
+                            <span class="adoption-card__size">Porte Médio</span>
+                            <span class="adoption-card__gender">Fêmea</span>
+                        </div>
+                        <p class="adoption-card__description">
+                            Cadela muito amorosa e protetora, excelente com crianças. Busca uma família para chamar de sua.
+                        </p>
+                        <div class="adoption-card__traits">
+                            <span class="adoption-card__trait">Protetora</span>
+                            <span class="adoption-card__trait">Amorosa</span>
+                            <span class="adoption-card__trait">Maternal</span>
+                        </div>
+                        <button class="adoption-card__btn" onclick="openAdoptionForm('Bella')">Quero Adotar</button>
+                    </div>
+                </article>
+
+                <!-- Dog Card 5 -->
+                <article class="adoption-card">
+                    <div class="adoption-card__image-wrapper">
+                        <img class="adoption-card__image" src="../images/adocao/cao5.jpg" alt="Rocky - Cão para adoção">
+                        <div class="adoption-card__badge">Disponível</div>
+                    </div>
+                    <div class="adoption-card__content">
+                        <h3 class="adoption-card__name">Rocky</h3>
+                        <div class="adoption-card__details">
+                            <span class="adoption-card__age">5 anos</span>
+                            <span class="adoption-card__size">Porte Pequeno</span>
+                            <span class="adoption-card__gender">Macho</span>
+                        </div>
+                        <p class="adoption-card__description">
+                            Cão maduro e equilibrado, perfeito para quem busca um companheiro tranquilo e fiel.
+                        </p>
+                        <div class="adoption-card__traits">
+                            <span class="adoption-card__trait">Maduro</span>
+                            <span class="adoption-card__trait">Fiel</span>
+                            <span class="adoption-card__trait">Equilibrado</span>
+                        </div>
+                        <button class="adoption-card__btn" onclick="openAdoptionForm('Rocky')">Quero Adotar</button>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="adoption-gallery__info">
+                <h3 class="adoption-gallery__info-title">Requisitos para Adoção</h3>
+                <ul class="adoption-gallery__requirements">
+                    <li>Ser maior de 18 anos</li>
+                    <li>Ter renda comprovada</li>
+                    <li>Residir em casa própria ou ter autorização do proprietário</li>
+                    <li>Comprometer-se com os cuidados veterinários</li>
+                    <li>Permitir visita prévia ao local onde o animal ficará</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adoption Blog Section -->
+    <section class="adoption-blog" id="blog-adocao">
+        <div class="adoption-blog__container">
+            <h2 class="adoption-blog__title">Guia de Adoção Responsável</h2>
+            <p class="adoption-blog__subtitle">Tudo que você precisa saber para adotar com responsabilidade</p>
+            
+            <div class="adoption-blog__grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-card__image-wrapper">
+                        <img class="blog-card__image" src="../images/adocao/cao1.jpg" alt="Preparando a casa para o novo pet">
+                        <div class="blog-card__category">Preparação</div>
+                    </div>
+                    <div class="blog-card__content">
+                        <h3 class="blog-card__title">Como Preparar sua Casa para o Novo Pet</h3>
+                        <p class="blog-card__excerpt">
+                            Descubra os itens essenciais e as adaptações necessárias para receber seu novo companheiro com segurança e conforto.
+                        </p>
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">15 de Outubro, 2024</span>
+                            <span class="blog-card__read-time">5 min de leitura</span>
+                        </div>
+                        <a href="artigo-preparacao-casa.html" class="blog-card__link">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-card__image-wrapper">
+                        <img class="blog-card__image" src="../images/adocao/cao2.jpg" alt="Primeiros dias com pet adotado">
+                        <div class="blog-card__category">Adaptação</div>
+                    </div>
+                    <div class="blog-card__content">
+                        <h3 class="blog-card__title">Os Primeiros 30 Dias com seu Pet Adotado</h3>
+                        <p class="blog-card__excerpt">
+                            Um guia completo para os primeiros dias cruciais que determinarão o sucesso da adaptação do seu novo amigo.
+                        </p>
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">12 de Outubro, 2024</span>
+                            <span class="blog-card__read-time">8 min de leitura</span>
+                        </div>
+                        <a href="artigo-primeiros-dias.html" class="blog-card__link">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-card__image-wrapper">
+                        <img class="blog-card__image" src="../images/adocao/cao3.jpg" alt="Cuidados veterinários essenciais">
+                        <div class="blog-card__category">Saúde</div>
+                    </div>
+                    <div class="blog-card__content">
+                        <h3 class="blog-card__title">Cuidados Veterinários Essenciais</h3>
+                        <p class="blog-card__excerpt">
+                            Entenda a importância das consultas regulares, vacinas e exames preventivos para manter seu pet sempre saudável.
+                        </p>
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">10 de Outubro, 2024</span>
+                            <span class="blog-card__read-time">6 min de leitura</span>
+                        </div>
+                        <a href="artigo-cuidados-veterinarios.html" class="blog-card__link">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card">
+                    <div class="blog-card__image-wrapper">
+                        <img class="blog-card__image" src="../images/adocao/cao4.jpg" alt="Alimentação adequada para pets">
+                        <div class="blog-card__category">Nutrição</div>
+                    </div>
+                    <div class="blog-card__content">
+                        <h3 class="blog-card__title">Alimentação Adequada por Idade e Porte</h3>
+                        <p class="blog-card__excerpt">
+                            Aprenda a escolher a ração ideal e estabelecer uma rotina alimentar saudável para seu pet adotado.
+                        </p>
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">8 de Outubro, 2024</span>
+                            <span class="blog-card__read-time">7 min de leitura</span>
+                        </div>
+                        <a href="artigo-alimentacao.html" class="blog-card__link">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card">
+                    <div class="blog-card__image-wrapper">
+                        <img class="blog-card__image" src="../images/adocao/cao5.jpg" alt="Treinamento e socialização">
+                        <div class="blog-card__category">Comportamento</div>
+                    </div>
+                    <div class="blog-card__content">
+                        <h3 class="blog-card__title">Treinamento e Socialização</h3>
+                        <p class="blog-card__excerpt">
+                            Dicas práticas para ensinar comandos básicos e socializar seu pet de forma positiva e eficaz.
+                        </p>
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">5 de Outubro, 2024</span>
+                            <span class="blog-card__read-time">9 min de leitura</span>
+                        </div>
+                        <a href="artigo-preparacao-casa.html" class="blog-card__link">Ler Artigo Completo</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card">
+                    <div class="blog-card__image-wrapper">
+                        <img class="blog-card__image" src="../images/adocao/cao1.jpg" alt="Benefícios da adoção">
+                        <div class="blog-card__category">Conscientização</div>
+                    </div>
+                    <div class="blog-card__content">
+                        <h3 class="blog-card__title">Os Benefícios da Adoção para Toda a Família</h3>
+                        <p class="blog-card__excerpt">
+                            Descubra como a adoção de um pet pode transformar positivamente a vida de toda a família.
+                        </p>
+                        <div class="blog-card__meta">
+                            <span class="blog-card__date">3 de Outubro, 2024</span>
+                            <span class="blog-card__read-time">4 min de leitura</span>
+                        </div>
+                        <a href="artigo-preparacao-casa.html" class="blog-card__link">Ler Artigo Completo</a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="adoption-blog__cta">
+                <h3 class="adoption-blog__cta-title">Precisa de Mais Informações?</h3>
+                <p class="adoption-blog__cta-text">
+                    Nossa equipe está sempre disponível para esclarecer suas dúvidas sobre adoção responsável.
+                </p>
+                <a href="#contato" class="adoption-blog__btn">Fale Conosco</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="depoimentos">
+        <div class="testimonials__container">
+            <h2 class="testimonials__title">O que nossos clientes dizem</h2>
+            <p class="testimonials__subtitle">Experiências reais de quem confia na PetLove</p>
+            
+            <div class="testimonials__carousel">
+                <div class="testimonials__carousel-container">
+                    <div class="testimonials__carousel-track" id="testimonialsTrack">
+                        <!-- Testimonial Slide 1 -->
+                        <div class="testimonial-slide">
+                            <article class="testimonial-card">
+                                <div class="testimonial-card__rating">
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                </div>
+                                <p class="testimonial-card__text">
+                                    "Ração premium de qualidade! Meu cachorro adorou e a entrega foi super rápida."
+                                </p>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar">👨</div>
+                                    <div class="testimonial-card__info">
+                                        <h4 class="testimonial-card__name">Carlos Silva</h4>
+                                        <p class="testimonial-card__location">São Paulo, SP</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Testimonial Slide 2 -->
+                        <div class="testimonial-slide">
+                            <article class="testimonial-card">
+                                <div class="testimonial-card__rating">
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                </div>
+                                <p class="testimonial-card__text">
+                                    "Produtos de ótima qualidade para minha gatinha! Tudo em um só lugar."
+                                </p>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar">👩</div>
+                                    <div class="testimonial-card__info">
+                                        <h4 class="testimonial-card__name">Ana Paula</h4>
+                                        <p class="testimonial-card__location">Rio de Janeiro, RJ</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Testimonial Slide 3 -->
+                        <div class="testimonial-slide">
+                            <article class="testimonial-card">
+                                <div class="testimonial-card__rating">
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                </div>
+                                <p class="testimonial-card__text">
+                                    "A cama ortopédica transformou o sono do meu labrador! Valeu cada centavo."
+                                </p>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar">👨</div>
+                                    <div class="testimonial-card__info">
+                                        <h4 class="testimonial-card__name">Roberto Mendes</h4>
+                                        <p class="testimonial-card__location">Belo Horizonte, MG</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Testimonial Slide 4 -->
+                        <div class="testimonial-slide">
+                            <article class="testimonial-card">
+                                <div class="testimonial-card__rating">
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                </div>
+                                <p class="testimonial-card__text">
+                                    "Excelente variedade de brinquedos! Meu poodle adora. Cliente fiel!"
+                                </p>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar">👩</div>
+                                    <div class="testimonial-card__info">
+                                        <h4 class="testimonial-card__name">Juliana Costa</h4>
+                                        <p class="testimonial-card__location">Curitiba, PR</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Testimonial Slide 5 -->
+                        <div class="testimonial-slide">
+                            <article class="testimonial-card">
+                                <div class="testimonial-card__rating">
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                </div>
+                                <p class="testimonial-card__text">
+                                    "Shampoo natural incrível! O pelo do meu maltês ficou macio e brilhante."
+                                </p>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar">👨</div>
+                                    <div class="testimonial-card__info">
+                                        <h4 class="testimonial-card__name">Fernando Oliveira</h4>
+                                        <p class="testimonial-card__location">Porto Alegre, RS</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- Testimonial Slide 6 -->
+                        <div class="testimonial-slide">
+                            <article class="testimonial-card">
+                                <div class="testimonial-card__rating">
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                    <span class="testimonial-card__star">⭐</span>
+                                </div>
+                                <p class="testimonial-card__text">
+                                    "Atendimento nota 10! Meu gato persa amou os petiscos naturais."
+                                </p>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar">👩</div>
+                                    <div class="testimonial-card__info">
+                                        <h4 class="testimonial-card__name">Mariana Santos</h4>
+                                        <p class="testimonial-card__location">Brasília, DF</p>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Navigation -->
+                <div class="testimonials__carousel-nav">
+                    <button class="testimonials__nav-btn testimonials__nav-btn--prev" id="prevBtn">
+                        <span class="testimonials__nav-arrow">‹</span>
+                    </button>
+                    <button class="testimonials__nav-btn testimonials__nav-btn--next" id="nextBtn">
+                        <span class="testimonials__nav-arrow">›</span>
+                    </button>
+                </div>
+                
+                <!-- Carousel Indicators -->
+                <div class="testimonials__indicators" id="testimonialsIndicators">
+                    <button class="testimonials__indicator testimonials__indicator--active" data-slide="0"></button>
+                    <button class="testimonials__indicator" data-slide="1"></button>
+                    <button class="testimonials__indicator" data-slide="2"></button>
+                    <button class="testimonials__indicator" data-slide="3"></button>
+                    <button class="testimonials__indicator" data-slide="4"></button>
+                    <button class="testimonials__indicator" data-slide="5"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contato">
+        <div class="contact__container">
+            <h2 class="contact__title">Entre em Contato</h2>
+            <p class="contact__subtitle">Tem alguma dúvida? Estamos aqui para ajudar!</p>
+            
+            <form class="contact__form" id="contactForm">
+                <div class="contact__form-row">
+                    <div class="contact__form-group">
+                        <label for="contact-name" class="contact__form-label">Nome Completo</label>
+                        <input 
+                            type="text" 
+                            id="contact-name" 
+                            class="contact__form-input" 
+                            placeholder="Digite seu nome"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="contact__form-group">
+                        <label for="contact-email" class="contact__form-label">E-mail</label>
+                        <input 
+                            type="email" 
+                            id="contact-email" 
+                            class="contact__form-input" 
+                            placeholder="seu@email.com"
+                            required
+                        >
+                    </div>
+                </div>
+                
+                <div class="contact__form-row">
+                    <div class="contact__form-group">
+                        <label for="contact-phone" class="contact__form-label">Telefone</label>
+                        <input 
+                            type="tel" 
+                            id="contact-phone" 
+                            class="contact__form-input" 
+                            placeholder="(00) 00000-0000"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="contact__form-group">
+                        <label for="contact-subject" class="contact__form-label">Assunto</label>
+                        <select id="contact-subject" class="contact__form-input" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="duvida">Dúvida sobre produtos</option>
+                            <option value="pedido">Informações sobre pedido</option>
+                            <option value="sugestao">Sugestão</option>
+                            <option value="reclamacao">Reclamação</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="contact__form-group">
+                    <label for="contact-message" class="contact__form-label">Mensagem</label>
+                    <textarea 
+                        id="contact-message" 
+                        class="contact__form-textarea" 
+                        placeholder="Digite sua mensagem aqui..."
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+                
+                <button type="submit" class="contact__form-submit">
+                    Enviar Mensagem
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <h3 class="footer__logo-text">🐾 PetLove</h3>
+                    <p class="footer__tagline">Amor e cuidado para seu melhor amigo</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Produtos</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Alimentação</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Brinquedos</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Acessórios</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Atendimento</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Contato</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">FAQ</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Suporte</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 PetLove. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../build/scripts/main.js"></script>
+    <script src="../build/scripts/checkout.js"></script>
+</body>
+</html>

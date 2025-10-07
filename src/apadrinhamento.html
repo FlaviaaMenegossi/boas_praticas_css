@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apadrinhamento - PetLove</title>
+    <link rel="stylesheet" href="../build/styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="index (1).html" style="text-decoration: none; color: inherit;">
+                    <h1 class="header__logo-text">🐾 PetLove</h1>
+                </a>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="index (1).html" class="header__nav-link">Início</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index (1).html#produtos" class="header__nav-link">Produtos</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="apadrinhamento.html" class="header__nav-link">Apadrinhamento</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="index (1).html#contato" class="header__nav-link">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header__actions">
+                <button class="header__cart-btn">
+                    <span class="header__cart-icon">🛒</span>
+                    <span class="header__cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="sponsorship-hero">
+        <div class="sponsorship-hero__container">
+            <h1 class="sponsorship-hero__title">Apadrinhe um Cãozinho</h1>
+            <p class="sponsorship-hero__subtitle">Faça a diferença na vida de um animal que precisa de você</p>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section class="how-it-works">
+        <div class="how-it-works__container">
+            <h2 class="how-it-works__title">Como Funciona o Apadrinhamento?</h2>
+            <p class="how-it-works__subtitle">Um processo simples para transformar vidas</p>
+            
+            <div class="how-it-works__steps">
+                <div class="how-it-works__step">
+                    <div class="how-it-works__step-icon">1</div>
+                    <h3 class="how-it-works__step-title">Escolha seu Afilhado</h3>
+                    <p class="how-it-works__step-description">Navegue pela galeria e escolha o cãozinho que tocou seu coração</p>
+                </div>
+                
+                <div class="how-it-works__step">
+                    <div class="how-it-works__step-icon">2</div>
+                    <h3 class="how-it-works__step-title">Selecione o Tipo de Ajuda</h3>
+                    <p class="how-it-works__step-description">Escolha como quer contribuir: ração, banho, vacina ou cuidados completos</p>
+                </div>
+                
+                <div class="how-it-works__step">
+                    <div class="how-it-works__step-icon">3</div>
+                    <h3 class="how-it-works__step-title">Preencha o Formulário</h3>
+                    <p class="how-it-works__step-description">Complete seus dados e finalize o apadrinhamento</p>
+                </div>
+                
+                <div class="how-it-works__step">
+                    <div class="how-it-works__step-icon">4</div>
+                    <h3 class="how-it-works__step-title">Acompanhe o Progresso</h3>
+                    <p class="how-it-works__step-description">Receba atualizações mensais sobre o bem-estar do seu afilhado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dogs Gallery Section -->
+    <section class="sponsorship-gallery">
+        <div class="sponsorship-gallery__container">
+            <h2 class="sponsorship-gallery__title">Escolha seu Afilhado</h2>
+            <p class="sponsorship-gallery__subtitle">Cãezinhos vira-lata esperando por sua ajuda</p>
+            
+            <div class="sponsorship-gallery__grid">
+                <!-- Dog 1 -->
+                <article class="sponsorship-dog-card">
+                    <div class="sponsorship-dog-card__image-wrapper">
+                        <img class="sponsorship-dog-card__image" src="../images/adocao/cao1.jpg" alt="Totó">
+                        <div class="sponsorship-dog-card__badge">Urgente</div>
+                    </div>
+                    <div class="sponsorship-dog-card__content">
+                        <h3 class="sponsorship-dog-card__name">Totó</h3>
+                        <div class="sponsorship-dog-card__details">
+                            <span class="sponsorship-dog-card__age">3 anos</span>
+                            <span class="sponsorship-dog-card__size">Médio</span>
+                        </div>
+                        <p class="sponsorship-dog-card__description">
+                            Vira-lata carinhoso resgatado das ruas. Precisa de cuidados veterinários urgentes e alimentação regular.
+                        </p>
+                        <div class="sponsorship-dog-card__needs">
+                            <span class="sponsorship-dog-card__need">🏥 Veterinário</span>
+                            <span class="sponsorship-dog-card__need">🍖 Ração</span>
+                            <span class="sponsorship-dog-card__need">💉 Vacinas</span>
+                        </div>
+                        <button class="sponsorship-dog-card__btn" onclick="selectDog('Totó')">Quero Apadrinhar</button>
+                    </div>
+                </article>
+
+                <!-- Dog 2 -->
+                <article class="sponsorship-dog-card">
+                    <div class="sponsorship-dog-card__image-wrapper">
+                        <img class="sponsorship-dog-card__image" src="../images/adocao/cao2.jpg" alt="Mel">
+                    </div>
+                    <div class="sponsorship-dog-card__content">
+                        <h3 class="sponsorship-dog-card__name">Mel</h3>
+                        <div class="sponsorship-dog-card__details">
+                            <span class="sponsorship-dog-card__age">1 ano</span>
+                            <span class="sponsorship-dog-card__size">Pequeno</span>
+                        </div>
+                        <p class="sponsorship-dog-card__description">
+                            Filhote encontrada abandonada. Muito dócil e brincalhona, precisa de alimentação e banhos regulares.
+                        </p>
+                        <div class="sponsorship-dog-card__needs">
+                            <span class="sponsorship-dog-card__need">🍖 Ração</span>
+                            <span class="sponsorship-dog-card__need">🛁 Banho</span>
+                        </div>
+                        <button class="sponsorship-dog-card__btn" onclick="selectDog('Mel')">Quero Apadrinhar</button>
+                    </div>
+                </article>
+
+                <!-- Dog 3 -->
+                <article class="sponsorship-dog-card">
+                    <div class="sponsorship-dog-card__image-wrapper">
+                        <img class="sponsorship-dog-card__image" src="../images/adocao/cao3.jpg" alt="Bingo">
+                    </div>
+                    <div class="sponsorship-dog-card__content">
+                        <h3 class="sponsorship-dog-card__name">Bingo</h3>
+                        <div class="sponsorship-dog-card__details">
+                            <span class="sponsorship-dog-card__age">4 anos</span>
+                            <span class="sponsorship-dog-card__size">Médio</span>
+                        </div>
+                        <p class="sponsorship-dog-card__description">
+                            Cão tranquilo resgatado de maus-tratos. Está se recuperando e precisa de cuidados veterinários contínuos.
+                        </p>
+                        <div class="sponsorship-dog-card__needs">
+                            <span class="sponsorship-dog-card__need">🏥 Veterinário</span>
+                            <span class="sponsorship-dog-card__need">🍖 Ração</span>
+                        </div>
+                        <button class="sponsorship-dog-card__btn" onclick="selectDog('Bingo')">Quero Apadrinhar</button>
+                    </div>
+                </article>
+
+                <!-- Dog 4 -->
+                <article class="sponsorship-dog-card">
+                    <div class="sponsorship-dog-card__image-wrapper">
+                        <img class="sponsorship-dog-card__image" src="../images/adocao/cao4.jpg" alt="Nina">
+                    </div>
+                    <div class="sponsorship-dog-card__content">
+                        <h3 class="sponsorship-dog-card__name">Nina</h3>
+                        <div class="sponsorship-dog-card__details">
+                            <span class="sponsorship-dog-card__age">5 anos</span>
+                            <span class="sponsorship-dog-card__size">Médio</span>
+                        </div>
+                        <p class="sponsorship-dog-card__description">
+                            Cadela muito amorosa que foi abandonada grávida. Já teve seus filhotes adotados e agora busca ajuda.
+                        </p>
+                        <div class="sponsorship-dog-card__needs">
+                            <span class="sponsorship-dog-card__need">🍖 Ração</span>
+                            <span class="sponsorship-dog-card__need">🛁 Banho</span>
+                            <span class="sponsorship-dog-card__need">💉 Vacinas</span>
+                        </div>
+                        <button class="sponsorship-dog-card__btn" onclick="selectDog('Nina')">Quero Apadrinhar</button>
+                    </div>
+                </article>
+
+                <!-- Dog 5 -->
+                <article class="sponsorship-dog-card">
+                    <div class="sponsorship-dog-card__image-wrapper">
+                        <img class="sponsorship-dog-card__image" src="../images/adocao/cao5.jpg" alt="Pipoca">
+                    </div>
+                    <div class="sponsorship-dog-card__content">
+                        <h3 class="sponsorship-dog-card__name">Pipoca</h3>
+                        <div class="sponsorship-dog-card__details">
+                            <span class="sponsorship-dog-card__age">2 anos</span>
+                            <span class="sponsorship-dog-card__size">Pequeno</span>
+                        </div>
+                        <p class="sponsorship-dog-card__description">
+                            Cãozinho alegre e energético. Foi resgatado de um abrigo superlotado e precisa de cuidados básicos.
+                        </p>
+                        <div class="sponsorship-dog-card__needs">
+                            <span class="sponsorship-dog-card__need">🍖 Ração</span>
+                            <span class="sponsorship-dog-card__need">🛁 Banho</span>
+                        </div>
+                        <button class="sponsorship-dog-card__btn" onclick="selectDog('Pipoca')">Quero Apadrinhar</button>
+                    </div>
+                </article>
+
+                <!-- Dog 6 -->
+                <article class="sponsorship-dog-card">
+                    <div class="sponsorship-dog-card__image-wrapper">
+                        <img class="sponsorship-dog-card__image" src="../images/adocao/cao1.jpg" alt="Thor">
+                        <div class="sponsorship-dog-card__badge">Urgente</div>
+                    </div>
+                    <div class="sponsorship-dog-card__content">
+                        <h3 class="sponsorship-dog-card__name">Thor</h3>
+                        <div class="sponsorship-dog-card__details">
+                            <span class="sponsorship-dog-card__age">6 anos</span>
+                            <span class="sponsorship-dog-card__size">Grande</span>
+                        </div>
+                        <p class="sponsorship-dog-card__description">
+                            Cão idoso que passou a vida na rua. Precisa de tratamento para problemas articulares e alimentação especial.
+                        </p>
+                        <div class="sponsorship-dog-card__needs">
+                            <span class="sponsorship-dog-card__need">🏥 Veterinário</span>
+                            <span class="sponsorship-dog-card__need">🍖 Ração</span>
+                            <span class="sponsorship-dog-card__need">💊 Medicação</span>
+                        </div>
+                        <button class="sponsorship-dog-card__btn" onclick="selectDog('Thor')">Quero Apadrinhar</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <div class="footer__logo">
+                    <h3 class="footer__logo-text">🐾 PetLove</h3>
+                    <p class="footer__tagline">Amor e cuidado para seu melhor amigo</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Produtos</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Alimentação</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Brinquedos</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Acessórios</a>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">Atendimento</h4>
+                        <ul class="footer__link-list">
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Contato</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">FAQ</a>
+                            </li>
+                            <li class="footer__link-item">
+                                <a href="#" class="footer__link">Suporte</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 PetLove. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../build/scripts/main.js"></script>
+    <script>
+        function selectDog(dogName) {
+            // Redirecionar para o formulário com o nome do cão
+            window.location.href = `formulario-apadrinhamento.html?dog=${encodeURIComponent(dogName)}`;
+        }
+    </script>
+</body>
+</html>

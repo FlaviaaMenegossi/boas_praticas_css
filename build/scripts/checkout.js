@@ -1,0 +1,41 @@
+let cart=JSON.parse(localStorage.getItem("petlove_cart"))||[],currentStep=1,userData={};function loadCart(){let o=document.getElementById("cartItems");var e=document.getElementById("cartEmpty"),t=document.getElementById("continueToRegister");0===cart.length?(o.style.display="none",e.style.display="flex",t.disabled=!0,t.style.opacity="0.5",t.style.cursor="not-allowed"):(o.innerHTML="",cart.forEach((e,t)=>{var n=document.createElement("div");n.className="cart-item",n.innerHTML=`
+            <div class="cart-item__image">
+                <img src="${e.image||"../images/racao.jpg"}" alt="${e.name}">
+            </div>
+            <div class="cart-item__details">
+                <h3 class="cart-item__name">${e.name}</h3>
+                <p class="cart-item__price">${e.price}</p>
+            </div>
+            <div class="cart-item__quantity">
+                <button class="cart-item__qty-btn" onclick="updateQuantity(${t}, -1)">-</button>
+                <span class="cart-item__qty">${e.quantity||1}</span>
+                <button class="cart-item__qty-btn" onclick="updateQuantity(${t}, 1)">+</button>
+            </div>
+            <div class="cart-item__total">
+                <strong>${formatPrice(parsePrice(e.price)*(e.quantity||1))}</strong>
+            </div>
+            <button class="cart-item__remove" onclick="removeFromCart(${t})">🗑️</button>
+        `,o.appendChild(n)}),updateOrderSummary())}function updateQuantity(e,t){cart[e].quantity||(cart[e].quantity=1),cart[e].quantity+=t,cart[e].quantity<1&&(cart[e].quantity=1),saveCart(),loadCart(),updateCartCount()}function removeFromCart(e){confirm("Deseja remover este item do carrinho?")&&(cart.splice(e,1),saveCart(),loadCart(),updateCartCount())}function saveCart(){localStorage.setItem("petlove_cart",JSON.stringify(cart))}function updateCartCount(){let t=cart.reduce((e,t)=>e+(t.quantity||1),0);document.querySelectorAll(".header__cart-count, #headerCartCount").forEach(e=>{e&&(e.textContent=t)})}function updateOrderSummary(){var e=cart.reduce((e,t)=>e+parsePrice(t.price)*(t.quantity||1),0),t=100<=e?0:15,n=e+t;document.getElementById("subtotal").textContent=formatPrice(e),document.getElementById("shipping").textContent=0==t?"Grátis":formatPrice(t),document.getElementById("total").textContent=formatPrice(n),document.getElementById("summarySubtotal")&&(document.getElementById("summarySubtotal").textContent=formatPrice(e),document.getElementById("summaryShipping").textContent=0==t?"Grátis":formatPrice(t),document.getElementById("summaryTotal").textContent=formatPrice(n),e=document.getElementById("summaryItems"))&&(e.innerHTML=cart.map(e=>`
+                <div class="order-summary__product">
+                    <span>${e.name} (${e.quantity||1}x)</span>
+                    <span>${formatPrice(parsePrice(e.price)*(e.quantity||1))}</span>
+                </div>
+            `).join(""))}function parsePrice(e){return parseFloat(e.replace("R$","").replace(/\./g,"").replace(",",".").trim())}function formatPrice(e){return"R$ "+e.toFixed(2).replace(".",",")}function goToStep(n){for(let e=1;e<=4;e++){var t=document.getElementById("step"+e);t&&(t.style.display="none")}var e=document.getElementById("step"+n);e&&(e.style.display="block"),document.querySelectorAll(".checkout__step").forEach((e,t)=>{t<n?e.classList.add("checkout__step--active"):e.classList.remove("checkout__step--active")}),currentStep=n,window.scrollTo({top:0,behavior:"smooth"}),3===n&&updateOrderSummary()}function setupRegistrationForm(){var e=document.getElementById("registrationForm");e&&e.addEventListener("submit",function(e){e.preventDefault(),userData={fullName:document.getElementById("fullName").value,cpf:document.getElementById("cpf").value,email:document.getElementById("email").value,phone:document.getElementById("phone").value,address:{cep:document.getElementById("cep").value,street:document.getElementById("street").value,number:document.getElementById("number").value,complement:document.getElementById("complement").value,neighborhood:document.getElementById("neighborhood").value,city:document.getElementById("city").value,state:document.getElementById("state").value}},goToStep(3)})}function setupCEPLookup(){var e=document.getElementById("cep");e&&e.addEventListener("blur",function(){var e=this.value.replace(/\D/g,"");8===e.length&&fetch(`https://viacep.com.br/ws/${e}/json/`).then(e=>e.json()).then(e=>{e.erro||(document.getElementById("street").value=e.logradouro,document.getElementById("neighborhood").value=e.bairro,document.getElementById("city").value=e.localidade,document.getElementById("state").value=e.uf,document.getElementById("number").focus())}).catch(e=>console.error("Erro ao buscar CEP:",e))})}function setupPaymentMethodToggle(){document.querySelectorAll('input[name="payment"]').forEach(e=>{e.addEventListener("change",function(){document.querySelectorAll(".payment-method__content").forEach(e=>{e.classList.remove("payment-method__content--active")});var e=document.getElementById(this.value+"Content");e&&e.classList.add("payment-method__content--active")})})}function setupCardFormatting(){var e=document.getElementById("cardNumber"),t=document.getElementById("cardExpiry"),n=document.getElementById("cardCVV");e&&e.addEventListener("input",function(e){var t=e.target.value.replace(/\s/g,""),t=t.match(/.{1,4}/g)?.join(" ")||t;e.target.value=t}),t&&t.addEventListener("input",function(e){let t=e.target.value.replace(/\D/g,"");2<=t.length&&(t=t.slice(0,2)+"/"+t.slice(2,4)),e.target.value=t}),n&&n.addEventListener("input",function(e){e.target.value=e.target.value.replace(/\D/g,"")})}function processPayment(){var n=document.querySelector('input[name="payment"]:checked');if(n){let e=n.value;if("credit-card"===e){var n=document.getElementById("cardNumber").value,o=document.getElementById("cardName").value,a=document.getElementById("cardExpiry").value,r=document.getElementById("cardCVV").value;if(!(n&&o&&a&&r))return void alert("Por favor, preencha todos os dados do cartão.")}let t=document.createElement("div");t.style.cssText=`
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 10000;
+    `,t.innerHTML=`
+        <div style="background: white; padding: 2rem; border-radius: 1rem; text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 1rem;">⏳</div>
+            <p style="font-family: 'Poppins', sans-serif; font-size: 1.2rem; color: #343A40;">
+                Processando pagamento...
+            </p>
+        </div>
+    `,document.body.appendChild(t),setTimeout(()=>{document.body.removeChild(t),completeOrder(e)},2e3)}else alert("Por favor, selecione uma forma de pagamento.")}function completeOrder(e){var t="PL"+Date.now().toString().slice(-8),n=(new Date).toLocaleDateString("pt-BR"),o=document.getElementById("total").textContent;document.getElementById("orderNumber").textContent=t,document.getElementById("orderDate").textContent=n,document.getElementById("orderTotal").textContent=o;let a="";"pix"===e?(a="PIX",document.getElementById("pixQRCode").style.display="block"):"boleto"===e?(a="Boleto Bancário",document.getElementById("boletoDownload").style.display="block",(t=new Date).setDate(t.getDate()+3),document.getElementById("boletoExpiry").textContent=t.toLocaleDateString("pt-BR")):(a="Cartão de Crédito",n=document.getElementById("installments").value,a+=` (${n}x)`),document.getElementById("orderPayment").textContent=a,cart=[],saveCart(),updateCartCount(),goToStep(4)}function copyPixCode(){document.getElementById("pixCode").select(),document.execCommand("copy"),alert("Código PIX copiado!")}function downloadBoleto(){alert("Em um sistema real, o boleto seria baixado aqui. Por enquanto, esta é uma simulação.")}document.addEventListener("DOMContentLoaded",function(){loadCart(),updateCartCount(),setupPaymentMethodToggle(),setupRegistrationForm(),setupCEPLookup(),setupCardFormatting()}),window.goToStep=goToStep,window.updateQuantity=updateQuantity,window.removeFromCart=removeFromCart,window.processPayment=processPayment,window.copyPixCode=copyPixCode,window.downloadBoleto=downloadBoleto;
